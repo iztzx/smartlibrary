@@ -1,4 +1,39 @@
-# Ignore all root-level items
-/*
-!.gitignore
-!smartlibrary/
+# Compiled class files
+*.class
+
+# Build output
+out_mvn/
+
+# IDE files
+.vscode/
+.idea/
+*.iml
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Other local files (not part of smartlibrary)
+/ArrayBag.java
+/ArrayBagDemo.java
+/BagInterface.java
+/BidCollectionInterface.java
+/BidInterface.java
+/CandyMachine_ADT.md
+/DoublyLinkedList.java
+/GroceryStoreSystem/
+/JohnDoe_U1234567.txt
+/MyLinkedList.java
+/Node.java
+/ReadMyLetter_U1234567/
+/SList/
+/StudentList.java
+/StudentManagement.java
+/TestDoublyLinkedList.java
+/TestLinkedList.java
+/VIVA1/
+/WIA1002 Individual Assignment Qs.pdf
+/c:DataStructure/
+/docs/
+/inventory.txt
+/pdf_text.txt

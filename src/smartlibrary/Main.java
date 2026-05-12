@@ -14,9 +14,9 @@ import java.awt.*;
 
 public class Main extends JFrame {
     private final LibraryADT library;
-    private static final String BOOKS_FILE = "smartlibrary/books.txt";
-    private static final String MEMBERS_FILE = "smartlibrary/members.txt";
-    private static final String TRANSACTIONS_FILE = "smartlibrary/transactions.txt";
+    private static final String BOOKS_FILE = "books.txt";
+    private static final String MEMBERS_FILE = "members.txt";
+    private static final String TRANSACTIONS_FILE = "transactions.txt";
 
     private JTable bookTable;
     private DefaultTableModel bookTableModel;

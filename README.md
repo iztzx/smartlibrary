@@ -1,4 +1,4 @@
-11# Smart Library Management System
+# Smart Library Management System
 
 A Java Swing GUI application for managing a library's books, members, and lending operations. Built entirely on custom data structures with zero dependency on `java.util` collections.
 
@@ -51,10 +51,8 @@ src/smartlibrary/
 ## Build & Run
 
 ```bash
-cd smartlibrary
-
 # Compile (with FlatLaf on classpath)
-javac -d out_mvn -sourcepath . -cp "lib/flatlaf-3.5.4.jar" smartlibrary/Main.java
+javac -d out_mvn -sourcepath src -cp "lib/flatlaf-3.5.4.jar" src/smartlibrary/Main.java
 
 # Run
 java -cp out_mvn:lib/flatlaf-3.5.4.jar smartlibrary.Main
