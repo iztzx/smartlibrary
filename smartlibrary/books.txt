@@ -1,0 +1,21 @@
+bookId|isbn|title|author|publisher|year|category|available
+1|978-0134685991|Effective Java|Joshua Bloch|Addison-Wesley|2018|Programming|false
+2|978-0262033848|Introduction to Algorithms|Thomas H. Cormen|MIT Press|2009|Computer Science|false
+3|978-0132350884|Clean Code|Robert C. Martin|Prentice Hall|2008|Programming|false
+4|978-0596007126|Head First Design Patterns|Eric Freeman|O'Reilly Media|2004|Programming|false
+5|978-1491950357|Building Microservices|Sam Newman|O'Reilly Media|2015|Software Engineering|false
+6|978-0134757599|Design Patterns|Erich Gamma|Addison-Wesley|1994|Software Engineering|false
+7|978-1593279288|Python Crash Course|Eric Matthes|No Starch Press|2019|Programming|true
+8|978-0131103627|The C Programming Language|Brian Kernighan|Prentice Hall|1988|Programming|true
+9|978-1449331818|Learning Python|Mark Lutz|O'Reilly Media|2013|Programming|false
+10|978-0321125217|Domain-Driven Design|Eric Evans|Addison-Wesley|2003|Software Engineering|true
+11|978-0134659753|Refactoring|Martin Fowler|Addison-Wesley|2018|Programming|true
+12|978-1617294129|Java Performance|Scott Oaks|O'Reilly Media|2014|Programming|false
+13|978-0596517748|JavaScript The Good Parts|Douglas Crockford|O'Reilly Media|2008|Programming|true
+14|978-0134670959|Database System Concepts|Abraham Silberschatz|McGraw-Hill|2019|Database|true
+15|978-1119523185|Artificial Intelligence|Stuart Russell|Pearson|2020|Artificial Intelligence|true
+16|978-0128126110|Machine Learning|Tom Mitchell|Elsevier|2021|Artificial Intelligence|false
+17|978-1492056294|Kubernetes in Action|Marko Lukša|Manning|2021|DevOps|true
+18|978-0135166333|Operating System Concepts|Abraham Silberschatz|Wiley|2018|Computer Science|true
+19|978-1787780071|Mastering Spring Boot 3.0|Dinesh Rajput|Packt|2022|Programming|true
+20|978-0134670959|Computer Networks|Andrew Tanenbaum|Prentice Hall|2021|Networking|false

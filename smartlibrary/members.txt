@@ -1,0 +1,16 @@
+memberId|name|phone|email|memberType|active
+101|Alice Johnson|012-3456789|alice.johnson@email.com|Student|true
+102|Bob Williams|012-3456790|bob.williams@email.com|Student|true
+103|Carol Smith|012-3456791|carol.smith@email.com|Staff|true
+104|David Lee|012-3456792|david.lee@email.com|Staff|true
+105|Emily Chen|012-3456793|emily.chen@email.com|Student|false
+106|Frank Brown|012-3456794|frank.brown@email.com|Staff|true
+107|Grace Kim|012-3456795|grace.kim@email.com|Student|true
+108|Henry Patel|012-3456796|henry.patel@email.com|Staff|true
+109|Irene Wang|012-3456797|irene.wang@email.com|Student|true
+110|Jack Thompson|012-3456798|jack.thompson@email.com|Staff|false
+111|Karen White|012-3456799|karen.white@email.com|Student|true
+112|Leo Martinez|012-3456800|leo.martinez@email.com|Staff|true
+113|Mia Roberts|012-3456801|mia.roberts@email.com|Student|true
+114|Nathan Clark|012-3456802|nathan.clark@email.com|Staff|true
+115|Olivia Lewis|012-3456803|olivia.lewis@email.com|Student|false
